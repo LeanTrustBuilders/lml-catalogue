@@ -3,8 +3,8 @@ name: Dataset
 # Builds the catalogue against LeanMachineLearning at the commit in lakefile.toml, extracts its dataset
 # with the extractor's action (the catalogue's theorems as the project, the LeanMachineLearning and
 # Mathlib declarations they mention as upstream nodes, with the annotations), and publishes it as the
-# release dataset-<commit12>. site-pilot merges it into LeanMachineLearning's dataset of the same
-# commit (evidence-core merge).
+# release dataset-<commit12>, to be merged into LeanMachineLearning's dataset of the same commit
+# (evidence-core merge).
 #
 # With it, the well-definedness analysis of LeanMachineLearning's bandit statements against the
 # domains this catalogue and the Mathlib catalogue declare (trust-extract welldefined): every theorem

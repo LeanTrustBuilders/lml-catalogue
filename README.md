@@ -26,13 +26,11 @@ definition of another library.
 CI builds the catalogue against LeanMachineLearning at the commit in `lakefile.toml`, extracts its
 dataset with the [extractor](https://github.com/LeanTrustBuilders/extractor), runs the
 well-definedness analysis of every theorem of `LeanMachineLearning.Online.Bandit`, and publishes the
-dataset as the release `dataset-<commit12>`. [site-pilot](https://github.com/LeanTrustBuilders/site-pilot)
-merges it into LeanMachineLearning's dataset of the same commit (`evidence-core merge`), which checks
-that the two agree on every declaration they share, and builds the site and the claim pages from the
-result.
+dataset as the release `dataset-<commit12>`. Merging it into LeanMachineLearning's dataset of the
+same commit (`evidence-core merge`) checks that the two agree on every declaration they share.
 
 ## Adding to it
 
-A new module under `LMLCatalogue/`, imported by `LMLCatalogue.lean`. Keep LeanMachineLearning at the
-commit site-pilot extracts (its `main`), and the manifest's other packages at the revisions
+A new module under `LMLCatalogue/`, imported by `LMLCatalogue.lean`. Keep LeanMachineLearning at a
+commit of its `main`, whose dataset its CI publishes, and the manifest's other packages at the revisions
 LeanMachineLearning's own manifest pins.
