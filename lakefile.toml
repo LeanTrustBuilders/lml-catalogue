@@ -7,19 +7,19 @@ defaultTargets = ["LMLCatalogue"]
 [[require]]
 name = "LeanMachineLearning"
 git = "https://github.com/LeanMachineLearning/LML"
-rev = "d707a02e790662645fc06cc69d19b65d8f6bfd78"
+rev = "c02d4a3afed9844f557b2387d07f6586269889d5"
 
 # The domains of Mathlib's definitions (the Bochner integral, the logarithm, …), for the analysis of
-# LeanMachineLearning's statements, and its discharger.
+# LeanMachineLearning's statements, and its discharger: its branch for LeanMachineLearning's Mathlib.
 [[require]]
 name = "MathlibCatalogue"
 git = "https://github.com/LeanTrustBuilders/mathlib-catalogue"
-rev = "main"
+rev = "mathlib-3b556f815b81"
 
 [[require]]
 name = "TrustAnnotations"
 git = "https://github.com/LeanTrustBuilders/annotations"
-rev = "main"
+rev = "v4.38.0-rc2"
 
 [[lean_lib]]
 name = "LMLCatalogue"

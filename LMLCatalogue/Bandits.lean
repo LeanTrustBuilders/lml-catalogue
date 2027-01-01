@@ -66,7 +66,7 @@ theorem eq_max_iff (f : ι → α) (x : α) : x = Function.max f ↔ (∃ i, f i
 /-- LeanMachineLearning's `isMaxOn_argmax`: it is an index where the tuple is largest. -/
 @[specifies argmax "it is an index where the tuple is largest"]
 theorem le_argmax (f : ι → α) (i : ι) : f i ≤ f (argmax f) :=
-  isMaxOn_argmax f i
+  isMaxOn_argmax f (Set.mem_univ i)
 
 end Max
 
@@ -94,7 +94,7 @@ theorem index_le_nextArm {K : ℕ} [NeZero K] {c : ℝ} {n : ℕ} (hn : K ≤ n)
     empMean' n h a + UCB.ucbWidth' c n h a ≤
       empMean' n h (UCB.nextArm K c n h) + UCB.ucbWidth' c n h (UCB.nextArm K c n h) := by
   simp only [UCB.nextArm, not_lt.mpr hn, ↓reduceIte]
-  exact isMaxOn_argmax (fun b => empMean' n h b + UCB.ucbWidth' c n h b) a
+  exact isMaxOn_argmax (fun b => empMean' n h b + UCB.ucbWidth' c n h b) (Set.mem_univ a)
 
 /-! ## Gaps and regret -/
 
